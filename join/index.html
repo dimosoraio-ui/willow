@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Willow, the study timer that grows a treehouse</title>
+<meta name="description" content="A calm study timer. Every hour you study grows a willow with a treehouse in it. Join the waiting list.">
+<meta property="og:title" content="Study, and a willow grows"><meta property="og:description" content="A calm study timer with a treehouse at the end of it."><meta property="og:image" content="%ORIGIN%/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7cc9ee"><link rel="icon" href="icon-180.png"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+@font-face{font-family:Commissioner;src:url(commissioner-latin.woff2) format('woff2');font-weight:400 900;font-display:swap}
+@font-face{font-family:Vollkorn;src:url(vollkorn-latin.woff2) format('woff2');font-weight:400 900;font-display:swap}
+:root{--ink:#15332a;--dim:#4c6659;--paper:#fbfff0;--meadow:#d8e8a4;--line:#b9cc8a;--go:#1c6b4f;--hot:#b8321f}
+*{box-sizing:border-box}body{margin:0;background:var(--meadow);color:var(--ink);font:400 17px/1.5 Commissioner,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.num{font-family:Vollkorn,Georgia,serif;margin:0;line-height:1.08;text-wrap:balance}p{margin:0}.w{max-width:1040px;margin:0 auto;padding:0 20px}.dim{color:var(--dim)}
+.top{background:#7cc9ee;padding:max(22px,env(safe-area-inset-top)) 0 0;text-align:center}
+.top h1{font-size:clamp(40px,10.5vw,84px);font-weight:800;letter-spacing:-.02em}.top p{margin:12px auto 0;max-width:32ch;font-size:clamp(17px,2.2vw,21px);font-weight:500}
+#sc{height:clamp(300px,46svh,560px);overflow:hidden;background:#7cc9ee}#sc svg{width:100%;height:100%;display:block}#sc .grow{transition:transform .25s}
+.grow-ctl{margin-top:-1px;background:#55a64c;padding:14px 0 26px}.grow-ctl .in{background:var(--paper);border-radius:20px;padding:16px 20px 18px;max-width:620px;margin:0 auto}
+.rd{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.rd .num{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.rd b{text-align:right;line-height:1.25}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:grab;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:linear-gradient(90deg,var(--go) var(--p,0%),var(--line) var(--p,0%))}input[type=range]::-moz-range-track{height:12px;border-radius:9px;background:linear-gradient(90deg,var(--go) var(--p,0%),var(--line) var(--p,0%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-11px;border-radius:50%;background:#ffd84d;border:4px solid var(--go)}input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#ffd84d;border:4px solid var(--go)}
+section{padding:56px 0}section h2{font-size:clamp(30px,5vw,46px);font-weight:800;letter-spacing:-.01em}
+.join{display:grid;gap:28px;align-items:center}.join form{display:grid;gap:10px}label{font-weight:600}
+input[type=email]{font:inherit;width:100%;min-height:54px;border:2px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);padding:0 16px}input:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+button{font:700 18px Commissioner,system-ui,sans-serif;min-height:54px;border:0;border-radius:14px;background:var(--go);color:#fff;padding:0 22px;cursor:pointer}button:hover{background:#15543e}button[disabled]{opacity:.6}
+.msg{min-height:1.5em;font-weight:600}.msg.bad{color:var(--hot)}.hp{position:absolute;left:-9999px}.done{background:var(--paper);border-radius:20px;padding:22px}
+.shots{background:var(--paper)}.row{display:grid;grid-auto-flow:column;grid-auto-columns:min(74vw,290px);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 20px 12px;margin:0 -20px;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+figure{margin:0;scroll-snap-align:center;display:grid;gap:12px;align-content:start}figure img{width:100%;height:auto;aspect-ratio:390/800;display:block;border-radius:30px;border:7px solid var(--ink)}figcaption b{display:block;font:700 21px/1.2 Vollkorn,Georgia,serif;margin-bottom:4px}
+.qa{display:grid;gap:26px}.qa h3{font-size:22px;margin-bottom:4px}.qa p{max-width:62ch}
+footer{padding:8px 0 48px;font-size:15px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;font-weight:600}details form{display:grid;gap:10px;max-width:420px;padding-bottom:8px}
+@media(min-width:820px){.join{grid-template-columns:1fr 1fr;gap:56px}.row{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:30px 0 0}.qa{grid-template-columns:1fr 1fr;gap:34px 56px}section{padding:84px 0}.top{padding-top:44px}#sc{height:min(45.8vw,900px)}.grow-ctl{margin-top:-104px;background:linear-gradient(#0000 104px,#55a64c 104px);position:relative}}
+@keyframes sway{from{transform:rotate(-1.4deg)}to{transform:rotate(1.4deg)}}.sway{animation:sway 6s ease-in-out infinite alternate;transform-origin:0 -340px}.sway.b{animation-duration:8s;animation-direction:alternate-reverse}
+.fall{animation:fall 11s linear infinite}@keyframes fall{from{transform:translate(0,-60px)}to{transform:translate(-50px,620px)}}.br{animation:br 3.6s ease-in-out infinite}@keyframes br{50%{transform:scale(1.03,.97)}}.tail{animation:tail 2.4s ease-in-out infinite alternate;transform-origin:26px -6px}@keyframes tail{to{transform:rotate(14deg)}}.smk{animation:smk 4s ease-in-out infinite}@keyframes smk{50%{transform:translate(5px,-7px);opacity:.4}}.tw{animation:tw 2.8s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}.fl{animation:fl .7s ease-in-out infinite alternate;transform-origin:0 -6px}@keyframes fl{to{transform:scale(.88,1.1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="top"><div class="w"><h1>Study, and a willow grows</h1><p>A calm study timer. Every hour adds to your tree, until there is a treehouse in it.</p></div></header>
+<div id="sc" aria-hidden="true"></div>
+<div class="grow-ctl"><div class="w"><div class="in"><div class="rd"><span class="num" id="hr">0 hours</span><b id="nm">Tiny sprout</b></div><input type="range" id="rg" min="0" max="1000" value="0" aria-label="Hours studied"><p class="dim" id="dy">Drag to study</p></div></div></div>
+<section id="list"><div class="w join"><div><h2>I made it for my girlfriend. Want one too?</h2><p style="margin-top:14px;max-width:46ch">She studies for hours and loves willow trees, so I built her a timer that grows one. It isn't open to everyone yet. Leave your email and you'll hear when it is.</p></div>
+<div id="jn"><form id="jf" novalidate><label for="em">Your email</label><input type="email" id="em" name="e" autocomplete="email" inputmode="email" maxlength="200" placeholder="you@example.com" required><input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true"><button>Tell me when it opens</button><p class="msg" id="jm" role="status"></p><p class="dim" style="font-size:15px">One email when it opens. Nothing else.</p></form></div></div></section>
+<section class="shots"><div class="w"><h2>What's inside</h2><div class="row">
+<figure><img src="timer.webp" width="780" height="1600" loading="lazy" alt="The timer running, with a plant in a pot and a cat asleep next to it"><figcaption><b>A timer with a cat</b>Pick a subject and start. Its plant grows while your cat naps next to you.</figcaption></figure>
+<figure><img src="home.webp" width="780" height="1600" loading="lazy" alt="A cosy room inside the willow with a bookcase, armchair, cat and fox"><figcaption><b>Rooms in the tree</b>The willow opens up as it grows. Decorate it, and see who moves in.</figcaption></figure>
+<figure><img src="crate.webp" width="780" height="1600" loading="lazy" alt="A Legendary crate opening with a hot air balloon coming out"><figcaption><b>Crates you earn</b>They fill up while you study. You can't buy them, only earn them.</figcaption></figure>
+<figure><img src="book.webp" width="780" height="1600" loading="lazy" alt="A page of the plant book for May with a flower for each subject"><figcaption><b>A book of your months</b>Each subject's plant is pressed into a page at the end of the month.</figcaption></figure>
+</div></div></section>
+<section><div class="w"><h2 style="margin-bottom:28px">Good to know</h2><div class="qa">
+<div><h3>What if I miss a day?</h3><p>Nothing dies. The willow naps and waits for you.</p></div>
+<div><h3>Will it be free?</h3><p>The timer, the plants and the willow will be. Some extras may cost something, and crates will never be for sale.</p></div>
+<div><h3>Which phones?</h3><p>It's a web app, so there is nothing to download from a store. It was made for an iPhone first.</p></div>
+<div><h3>When does it open?</h3><p>When enough people want it. This list is how I find out.</p></div></div></div></section>
+<footer><div class="w"><p class="dim" style="max-width:66ch"><b>Your email.</b> It's kept in the EU and used only to tell you when Willow opens. I also save which video sent you here. You can remove it any time.<span id="ct"> %CONTACT%</span></p>
+<details><summary>Remove my email</summary><form id="lf" novalidate><label for="le">The email you signed up with</label><input type="email" id="le" autocomplete="email" inputmode="email" maxlength="200"><button>Remove it</button><p class="msg" id="lm" role="status"></p></form></details></div></footer>
+<script>
+const $=i=>document.getElementById(i),MAX=24000,size=m=>m<=0?.2:.24+.76*Math.pow(Math.min(1,m/MAX),.36);let G=null,cur=-1,auto=1;
+const show=v=>{const t=v/1000,h=v>=1000?400:Math.round(400*Math.pow(t,2.2)),m=h*60;$('rg').style.setProperty('--p',v/10+'%');$('hr').textContent=h==1?'1 hour':h+' hours';$('rg').setAttribute('aria-valuetext',$('hr').textContent);const d=Math.ceil(h/3);$('dy').textContent=h?`That's ${d==1?'1 day':d+' days'} at 3 hours a day.`:'Drag to see it grow.';if(!G)return;let i=0;while(i+1<G.length&&h>=G[i+1][0])i++;$('nm').textContent=G[i][1];if(i!=cur){$('sc').innerHTML=G[i][2];cur=i}const g=document.querySelector('#sc .grow');if(g)g.style.transform=`scale(${(size(Math.max(m,30))/size(Math.max(G[i][0]*60,30))).toFixed(3)})`};
+$('rg').addEventListener('input',e=>{auto=0;show(+e.target.value)});$('rg').addEventListener('pointerdown',()=>auto=0);
+fetch('stages.json').then(r=>r.json()).then(g=>{G=g;if(matchMedia('(prefers-reduced-motion:reduce)').matches){$('rg').value=1000;return show(1000)}show(0);const t0=performance.now()+500,D=6500;(function f(n){if(!auto)return;const t=Math.min(1,Math.max(0,(n-t0)/D)),v=Math.round(1000*(t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2));$('rg').value=v;show(v);if(t<1)requestAnimationFrame(f)})(performance.now())}).catch(()=>{});show(0);
+const from=(new URLSearchParams(location.search).get('v')||'').replace(/[^\w-]/g,'').slice(0,12),ok=e=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
+async function send(p,b,msg,btn){btn.disabled=true;msg.className='msg';msg.textContent='';try{const r=await fetch(p,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)});if(r.status==429)throw'Too many tries. Wait a minute and try again.';if(!r.ok)throw 0;return true}catch(e){msg.className='msg bad';msg.textContent=typeof e=='string'?e:'That did not go through. Check your internet and try again.';return false}finally{btn.disabled=false}}
+const bad=(m,i)=>{m.className='msg bad';m.textContent='Check the email address. Something is missing.';i.focus()};
+$('jf').onsubmit=async e=>{e.preventDefault();const v=$('em').value.trim();if(!ok(v))return bad($('jm'),$('em'));if(await send('join',{e:v,from,site:e.target.site.value},$('jm'),e.target.querySelector('button'))){const d=document.createElement('div');d.className='done';d.innerHTML='<h3 style="font-size:28px">You\'re on the list</h3><p style="margin-top:8px"></p>';d.lastChild.textContent=`One email will come to ${v} when Willow opens.`;$('jn').replaceChildren(d)}};
+$('lf').onsubmit=async e=>{e.preventDefault();const v=$('le').value.trim();if(!ok(v))return bad($('lm'),$('le'));if(await send('leave',{e:v},$('lm'),e.target.querySelector('button'))){$('lm').textContent='Done. That email is not on the list anymore.';$('le').value=''}};
+</script></body></html>
