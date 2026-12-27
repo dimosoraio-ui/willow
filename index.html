@@ -177,12 +177,15 @@ dialog form{display:grid;gap:14px}dialog label{font-weight:600;display:grid;gap:
 #cut .txt h2{font-size:36px}#cut .txt b{display:inline-block;background:var(--c);color:#0b1f1c;border-radius:20px;padding:2px 14px;margin-bottom:8px}#cut .txt .go{background:#fff;color:#0f2a26;margin-top:14px;min-width:160px}
 #cut .hint{position:absolute;left:0;right:0;top:12%;text-align:center;padding:0 16px}#cut.o .hint{display:none}#cut .hint h2{font-size:34px}
 #cut .lf{position:absolute;left:50%;top:56%;width:16px;height:9px;border-radius:100% 0;opacity:0}#cut.o .lf{animation:burst 2.4s var(--d) ease-out}@keyframes burst{10%{opacity:1}to{opacity:0;transform:translate(var(--x),var(--y)) rotate(700deg)}}
+html.tch :focus-visible{outline:0}html.tch input:focus,html.tch textarea:focus,html.tch select:focus{border-color:var(--go)}
 </style>
 <nav id="nav"><a href="#willow">Willow</a><a href="#room">Home</a><a href="#crates">Crates</a><a href="#book">Book</a><a href="#charts">Charts</a></nav>
 <dialog id="dlg"></dialog><dialog id="cut" aria-label="Opening a crate"></dialog><div id="toast" role="status" hidden></div>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+/* the focus outline is for keyboards, not for fingers */
+for(const[t,v]of[['pointerdown',1],['keydown',0]])addEventListener(t,e=>{if(v||['Tab','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)&&!/INPUT|TEXTAREA/.test(e.target.tagName)||e.key=='Tab')document.documentElement.classList.toggle('tch',!!v)},true);if(matchMedia('(pointer:coarse)').matches)document.documentElement.classList.add('tch');
 const DAY=864e5,uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const day0=t=>{const d=new Date(t);d.setHours(0,0,0,0);return+d},ymd=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')},pday=s=>{const[a,b,c]=String(s).split('-').map(Number);return+new Date(a,b-1,c)};
 const gap=(a,b)=>Math.round((day0(b)-day0(a))/DAY),back=n=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-n);return+d};
