@@ -1,12 +1,22 @@
 {
- "v": 40,
+ "v": "40.1",
  "t": [
   "A study streak, with one rest day a week",
   "A daily reward after 30 minutes of study",
   "Exam plants grow in your meadow, live",
   "Exam streaks: keep one for a better crate",
   "Pick the days and the time of your reminders",
+  "A reminder when an exam is close and time is short",
   "Four new flowers for your subjects",
-  "New crates, all of them"
+  "New crates, and you can open them right on the Willow page",
+  "Tap your pets outside to say hi",
+  "All your pets take turns in your notifications"
+ ],
+ "f": [
+  "The menu stays at the bottom of the screen",
+  "Snow and petals land on the ground",
+  "Tall plants are no longer cut off under Home, Outside",
+  "A big flower no longer hides the name next to it",
+  "The room you are in stays in view at Home"
  ]
 }
