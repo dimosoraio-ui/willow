@@ -715,7 +715,7 @@ function renderBook(){const now=ym(Date.now()),a=ses(),f0=a[0]?ym(a[0].at):now;$
 <div class="bpl ${bk==now?'':'done'}">${G.map(g=>`<figure style="width:${w(G.length)}"><div class="tape"><svg viewBox="${-vw2} ${12-hh(mxm)} ${2*vw2} ${hh(mxm)}" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${big(g.f,g.m,g.vs)}</svg></div><figcaption><b>${esc(g.n)}</b>${GS[gst(g.m)][1]}<br>${hm(g.m)}</figcaption></figure>`).join('')}</div>
 ${X.length?`<h4>Exams</h4><div class="bpl done">${X.map(({e,x})=>`<figure style="width:31%" data-exc="${esc(e.id)}" tabindex="0" role="button"><div class="tape"><svg viewBox="-68 -168 136 178" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${examPlant(x.p,1,e.t)}</svg></div><figcaption><b>${esc(e.n)}</b>${x.name}<br>${hm(x.m)}</figcaption></figure>`).join('')}</div>`:''}
 <h4>Day by day</h4>${calHtml(bk,D)}<p class="dl" aria-live="polite">${bday?dayTxt(bday,D[bday]):'A bigger flower is a longer day. Tap one to look at it.'}</p>
-${(L=>L.length?`<h4>Moments</h4><ul class="nws">${L.map(([i,t])=>`<li>${i}<span>${t}</span></li>`).join('')}</ul>`:'')(moments(bk,D))}
+${(L=>L.length?`<h4>Moments</h4><ul class="nws">${L.map(([i,t])=>`<li>${i}<span>${t.replace(/(\d) (h|m|min)\b(?! *[a-z]*>)/g,'$1\u00a0$2')}</span></li>`).join('')}</ul>`:'')(moments(bk,D))}
 <h4>Your note</h4>${nt?`<p class="nt">${esc(nt)}</p>`:''}<button class="out" data-do="bnote">${nt?'Change the note':'Write something to remember'}</button>
 ${G.length?`<button class="go" data-do="shm">Share ${mname(bk).split(' ')[0]}</button>`:''}`:`<h3>${mname(bk)}</h3><p class="ps">Nothing on this page yet. Study something and it starts to grow.</p>`;
  /* each row is as high as its tallest plant */
