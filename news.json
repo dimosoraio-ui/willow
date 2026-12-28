@@ -1,12 +1,15 @@
 {
- "v": "42",
+ "v": "43",
  "t": [
-  "Rare flowers have a whole new look",
-  "New rare flowers that only grow in one season",
-  "A special moment when you find one",
-  "Each one brings a gift for your crate",
-  "Longer sessions have better luck",
-  "Tap a rare flower under Crates to see it up close"
+  "Pick your own colours, under ⋯",
+  "Four saved layouts for your flowers, at Home, Outside",
+  "Bigger, fluffier trees, with snow on top in winter",
+  "Willow growth by week, month or year"
  ],
- "f": []
+ "f": [
+  "Moonlit flowers really glow at night",
+  "The chimney stands on the roof",
+  "Flowers only react when you tap the flower itself",
+  "Exams far away are counted in months or years"
+ ]
 }
