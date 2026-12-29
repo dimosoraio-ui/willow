@@ -1,4 +1,4 @@
-//willow widget 3
+//willow widget 4
 const fm=FileManager.local(),dir=fm.documentsDirectory(),P=n=>fm.joinPath(dir,"willow-"+n),fam=config.widgetFamily||"large",acc=fam.startsWith("accessory")
 const J=async()=>{try{const q=new Request(B+"/r/"+R+"?t="+Date.now());q.timeoutInterval=8;const t=await q.loadString(),d=JSON.parse(t);if(d.error=="none")return{off:1};if(!d.v)throw 0;fm.writeString(P("d.json"),t);return d}catch(e){try{return JSON.parse(fm.readString(P("d.json")))}catch(x){return null}}}
 const I=async k=>{try{const q=new Request(B+"/r/"+R+"/"+k+"?t="+Date.now());q.timeoutInterval=10;const i=await q.loadImage();fm.writeImage(P(k+".jpg"),i);return i}catch(e){return fm.fileExists(P(k+".jpg"))?fm.readImage(P(k+".jpg")):null}}
@@ -20,10 +20,11 @@ else if(done){T(w,"Time's up!",18,1);T(w,sh(d.n,20)+" is done",13)}
 else if(pause){T(w,sh(d.n,18)+" is paused",14,1);if(d.left)T(w,mm(d.left)+(d.left>0?" left":""),20,1)}
 else if(note){T(w,note,14,1,null,3)}
 else{T(w,str||"Willow",16,1);if(ex)T(w,ex,13,0,null,2)}}
-else{const k=fam=="small"?"s":fam=="medium"?"m":"l",im=await I(k);if(im)w.backgroundImage=im;else w.backgroundColor=C(d.dark?"#0f1c48":"#8cd0ee")
-const ink=d.dark?C("#ffffff"):C("#12302a");if(d.dark)ink.lit=1;const big=run?null:done?"Time's up!":pause?(d.left?mm(d.left):"Paused"):str||"Willow",sub=run?d.n:done?d.n+" is done":pause?d.n+" is paused":ex||(d.today?d.today+" min today":"")
-if(k=="s"){w.setPadding(13,14,12,12);const h=col(w);if(run){L(T(h,sh(d.n,16),13,1,ink));L(clock(h,30,ink))}else{L(T(h,big,19,1,ink));if(sub)L(T(h,sub,12,0,ink,2))}w.addSpacer()}
-else if(k=="m"){w.setPadding(16,18,14,18);const h=col(w,132);if(run){L(T(h,sh(d.n,20),16,1,ink));L(clock(h,(tick>now?tick-now:now-tick)>=33e5?38:46,ink))}else{L(T(h,big,27,1,ink));if(sub)L(T(h,sub,14,0,ink,2))}w.addSpacer();if(note){const b=col(w,132);b.backgroundColor=C("#fffdf2",.94);b.cornerRadius=13;b.setPadding(8,11,8,11);L(T(b,note,13,1,C("#15332a"),2))}}
-else{w.setPadding(10,10,10,10);w.addSpacer();const b=w.addStack();b.centerAlignContent();b.size=new Size(0,56);b.backgroundColor=C("#fffdf2",.96);b.cornerRadius=18;b.setPadding(4,16,4,16);const dk=C("#15332a"),dm=C("#4c6659"),a=b.addStack();a.layoutVertically();if(run){T(a,sh(d.n,note?16:26),13,1,dm);clock(a,26,dk)}else{T(a,big,21,1,dk);if(sub)T(a,sub,13,0,dm)}b.addSpacer();if(note){const n=b.addStack();n.size=new Size(140,0);L(T(n,note,13,1,C("#1c6b4d"),3));n.addSpacer()}}}}
+else{const k=fam=="small"?"s":fam=="medium"?"m":"l",im=await I(k),tn=d.tint;/* tinted icons: the iPhone drops the background, so the drawing is part of the content, and nothing is a full block */
+let o=w;if(tn){w.setPadding(0,0,0,0);o=w.addStack();o.layoutVertically();if(im)o.backgroundImage=im}else if(im)w.backgroundImage=im;else w.backgroundColor=C(d.dark?"#0f1c48":"#8cd0ee")
+const ink=d.dark||tn?C("#ffffff"):C("#12302a"),pane=a=>tn?C("#ffffff",.16):C("#fffdf2",a),on=c=>tn?ink:C(c);if(d.dark&&!tn)ink.lit=1;const big=run?null:done?"Time's up!":pause?(d.left?mm(d.left):"Paused"):str||"Willow",sub=run?d.n:done?d.n+" is done":pause?d.n+" is paused":ex||(d.today?d.today+" min today":"")
+if(k=="s"){o.setPadding(13,14,12,12);const h=col(o);if(run){L(T(h,sh(d.n,16),13,1,ink));L(clock(h,30,ink))}else{L(T(h,big,19,1,ink));if(sub)L(T(h,sub,12,0,ink,2))}o.addSpacer()}
+else if(k=="m"){o.setPadding(16,18,14,18);const h=col(o,132);if(run){L(T(h,sh(d.n,20),16,1,ink));L(clock(h,(tick>now?tick-now:now-tick)>=33e5?38:46,ink))}else{L(T(h,big,27,1,ink));if(sub)L(T(h,sub,14,0,ink,2))}o.addSpacer();if(note){const b=col(o,132);b.backgroundColor=pane(.94);b.cornerRadius=13;b.setPadding(8,11,8,11);L(T(b,note,13,1,on("#15332a"),2))}}
+else{o.setPadding(10,10,10,10);o.addSpacer();const b=o.addStack();b.centerAlignContent();b.size=new Size(0,56);b.backgroundColor=pane(.96);b.cornerRadius=18;b.setPadding(4,16,4,16);const dk=on("#15332a"),dm=on("#4c6659"),a=b.addStack();a.layoutVertically();if(run){T(a,sh(d.n,note?16:26),13,1,dm);clock(a,26,dk)}else{T(a,big,21,1,dk);if(sub)T(a,sub,13,0,dm)}b.addSpacer();if(note){const n=b.addStack();n.size=new Size(140,0);L(T(n,note,13,1,on("#1c6b4d"),3));n.addSpacer()}}}}
 Script.setWidget(w)
 if(!config.runsInWidget)await w.presentLarge()
