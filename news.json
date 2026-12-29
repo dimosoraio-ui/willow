@@ -1,12 +1,154 @@
 {
- "v": "45.3",
- "t": [
-  "Your weekly rest day is back: one missed day a week keeps your streak"
- ],
+ "v": "45.4",
+ "t": [],
  "f": [
-  "Every flower on a plant has its own room, none hides behind another",
-  "Rare flowers grow just like the others, and the open ones keep their colour",
-  "A plant takes as many rare flowers as it has stems. Full ones start again on the 1st",
-  "Leaves sit on their stems and have their whole shape"
+  "Willow finds a new version as soon as you open it, and updates by itself",
+  "After every update, Willow tells you what changed",
+  "While your timer runs, a line tells you that a new version is ready. Your timer keeps running when you update"
+ ],
+ "h": [
+  [
+   "45.4",
+   "29 Dec",
+   [],
+   [
+    "Willow finds a new version as soon as you open it, and updates by itself",
+    "After every update, Willow tells you what changed",
+    "While your timer runs, a line tells you that a new version is ready. Your timer keeps running when you update"
+   ]
+  ],
+  [
+   "45.3",
+   "29 Dec",
+   [
+    "Your weekly rest day is back: one missed day a week keeps your streak"
+   ],
+   [
+    "Every flower on a plant has its own room, none hides behind another",
+    "Rare flowers grow just like the others, and the open ones keep their colour",
+    "A plant takes as many rare flowers as it has stems. Full ones start again on the 1st",
+    "Leaves sit on their stems and have their whole shape"
+   ]
+  ],
+  [
+   "45.2",
+   "29 Dec",
+   [],
+   [
+    "New stems come up with small green buds already on them, like real plants",
+    "Buds slowly get their colour before they open",
+    "Lavender flowers sit right on their stems",
+    "On exam day, your exam flower opens slowly"
+   ]
+  ],
+  [
+   "45.1",
+   "29 Dec",
+   [],
+   [
+    "Studying past midnight counts for both days, so your streak stays",
+    "A timer you paused yesterday counts for yesterday",
+    "Your things outside get darker at night too",
+    "The numbers on the filters are easier to read",
+    "One damaged entry can no longer stop Willow from opening"
+   ]
+  ],
+  [
+   "45",
+   "29 Dec",
+   [
+    "Everything from the crates is drawn anew, with real wood, glass and brass. You keep all of it",
+    "Rooms with real floorboards, warm walls and light from the window",
+    "Five new crates",
+    "Exam plants grow like the real plant now, each in its own way",
+    "A better list for your things: see where each one is, and put it in a room with one tap",
+    "Bring something from another room while you decorate"
+   ],
+   []
+  ],
+  [
+   "44.1",
+   "29 Dec",
+   [],
+   [
+    "Treats come in again after every session",
+    "Flowers open slowly now, and rare ones start as a small bud too",
+    "Rare flowers are as big as the others, and fit in with them",
+    "The plant in the open timer grows and moves while you study",
+    "Your daily reward is ready at the same time every day",
+    "A missed day ends a streak, and Willow warns you an hour before",
+    "A backup keeps your colours, layouts and tree spots too",
+    "Tapping twice no longer zooms in",
+    "Tidy flowers in the Book, and a whole settings wheel"
+   ]
+  ],
+  [
+   "44",
+   "29 Dec",
+   [
+    "A study bar that is always there: subject, length and Start, no scrolling",
+    "During a session it shows your time and Pause on every page",
+    "Your willow is drawn anew, after real weeping willows",
+    "All 12 flowers are new, and each grows like the real plant",
+    "Four flowers changed kind: jade vine, hydrangea, foxglove and bluebell",
+    "Settings are in one tidy place, top right"
+   ],
+   []
+  ],
+  [
+   "43.5",
+   "28 Dec",
+   [],
+   [
+    "You see a rare flower right away, on a plant of any size",
+    "This card is short now, and older updates are under Past updates",
+    "All colours are easy on your eyes, your own ones too",
+    "Your colours reach the Book and the streak days",
+    "All 22 trees are drawn anew, each with its own shape"
+   ]
+  ],
+  [
+   "43.4",
+   "28 Dec",
+   [],
+   [
+    "The treehouse has a real roof, with the chimney on it",
+    "The attic is part of the house now",
+    "Sliding a tree no longer moves the page",
+    "Trees you had before find a good spot by themselves"
+   ]
+  ],
+  [
+   "43.3",
+   "28 Dec",
+   [],
+   [
+    "No faint edge left and right of the hills"
+   ]
+  ],
+  [
+   "43.2",
+   "28 Dec",
+   [],
+   [
+    "Your timer is safe if you open Willow twice, update or restart",
+    "The ⋯ button is there while you study too",
+    "Snow lands on your things and melts again",
+    "All your trees fit, with the tall ones behind",
+    "Tidy leaves on big plants",
+    "More room for your things at Home, Outside",
+    "Taps and frames follow the size of each flower",
+    "Layouts show a real picture of your meadow",
+    "No more thin line under the willow"
+   ]
+  ],
+  [
+   "43.1",
+   "28 Dec",
+   [],
+   [
+    "Month names above the 16-week chart no longer touch"
+   ]
+  ]
  ]
 }
