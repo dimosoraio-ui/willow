@@ -1,12 +1,20 @@
 {
- "v": "45.4",
+ "v": "45.5",
  "t": [],
  "f": [
-  "Willow finds a new version as soon as you open it, and updates by itself",
-  "After every update, Willow tells you what changed",
-  "While your timer runs, a line tells you that a new version is ready. Your timer keeps running when you update"
+  "The message after an update comes right away, also while your timer runs",
+  "It stays until you have read it"
  ],
  "h": [
+  [
+   "45.5",
+   "29 Dec",
+   [],
+   [
+    "The message after an update comes right away, also while your timer runs",
+    "It stays until you have read it"
+   ]
+  ],
   [
    "45.4",
    "29 Dec",
@@ -140,14 +148,6 @@
     "Taps and frames follow the size of each flower",
     "Layouts show a real picture of your meadow",
     "No more thin line under the willow"
-   ]
-  ],
-  [
-   "43.1",
-   "28 Dec",
-   [],
-   [
-    "Month names above the 16-week chart no longer touch"
    ]
   ]
  ]
