@@ -1,11 +1,24 @@
 {
- "v": "46.1",
+ "v": "46.2",
  "t": [],
  "f": [
-  "A message about a big update stays until you have seen it",
-  "Pip no longer leaves a music player behind after his tour"
+  "The hammock and the fairy house are drawn anew, and ten more things from crates have no loose pieces",
+  "Every bell and bud hangs on its stem",
+  "The glow around a grown plant is soft",
+  "A tip for Samsung phones, if the colours look strange"
  ],
  "h": [
+  [
+   "46.2",
+   "30 Dec",
+   [],
+   [
+    "The hammock and the fairy house are drawn anew, and ten more things from crates have no loose pieces",
+    "Every bell and bud hangs on its stem",
+    "The glow around a grown plant is soft",
+    "A tip for Samsung phones, if the colours look strange"
+   ]
+  ],
   [
    "46.1",
    "29 Dec",
@@ -144,17 +157,6 @@
     "All colours are easy on your eyes, your own ones too",
     "Your colours reach the Book and the streak days",
     "All 22 trees are drawn anew, each with its own shape"
-   ]
-  ],
-  [
-   "43.4",
-   "28 Dec",
-   [],
-   [
-    "The treehouse has a real roof, with the chimney on it",
-    "The attic is part of the house now",
-    "Sliding a tree no longer moves the page",
-    "Trees you had before find a good spot by themselves"
    ]
   ]
  ],
