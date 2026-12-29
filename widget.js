@@ -1,4 +1,4 @@
-//willow widget 2
+//willow widget 3
 const fm=FileManager.local(),dir=fm.documentsDirectory(),P=n=>fm.joinPath(dir,"willow-"+n),fam=config.widgetFamily||"large",acc=fam.startsWith("accessory")
 const J=async()=>{try{const q=new Request(B+"/r/"+R+"?t="+Date.now());q.timeoutInterval=8;const t=await q.loadString(),d=JSON.parse(t);if(d.error=="none")return{off:1};if(!d.v)throw 0;fm.writeString(P("d.json"),t);return d}catch(e){try{return JSON.parse(fm.readString(P("d.json")))}catch(x){return null}}}
 const I=async k=>{try{const q=new Request(B+"/r/"+R+"/"+k+"?t="+Date.now());q.timeoutInterval=10;const i=await q.loadImage();fm.writeImage(P(k+".jpg"),i);return i}catch(e){return fm.fileExists(P(k+".jpg"))?fm.readImage(P(k+".jpg")):null}}
@@ -11,7 +11,8 @@ const T=(o,t,s,b,c,l=1)=>{const x=o.addText(t);x.font=b?Font.boldRoundedSystemFo
 if(!d||d.off){T(w,"Willow",16,1);T(w,d?"The widget is turned off in Willow.":"No internet yet.",13,0,null,3);w.refreshAfterDate=new Date(now+9e5)}
 else{const run=d.st=="run"&&(d.end?d.end>now:!d.left||now-d.left<432e5),done=d.st=="run"&&d.end&&d.end<=now,pause=d.st=="pause",ex=d.ex&&days(d.ex[1])>=0?d.ex[0]+" "+inD(days(d.ex[1])):"",str=d.streak>0?d.streak+" day streak":"",note=d.note&&now-d.note.at<2592e5?d.note.t:"",p2=n=>String(n).padStart(2,"0"),mm=s=>(s=Math.abs(s),s<3600?Math.floor(s/60):Math.floor(s/3600)+":"+p2(Math.floor(s%3600/60)))+":"+p2(s%60),tick=d.end||(d.left>1e12?d.left:0)
 const clock=(o,s,c)=>{if(tick){const x=o.addDate(new Date(tick));x.applyTimerStyle();x.font=Font.boldRoundedSystemFont(s);if(c)x.textColor=c;x.lineLimit=1;x.minimumScaleFactor=.5;sha(x,c);return x}return T(o,"Studying",s*.6,1,c)}
-w.refreshAfterDate=new Date(run&&d.end?Math.min(d.end+2e3,now+12e5):now+6e5)
+/* the iPhone allows only so many looks a day: often while studying, seldom otherwise */
+const hr=new Date().getHours();w.refreshAfterDate=new Date(run&&d.end?Math.min(d.end+2e3,now+3e5):run||pause?now+3e5:now+(hr<7?36e5:9e5))
 if(acc){if(fam=="accessoryInline")T(w,run?d.n+(d.end?" until "+new Date(d.end).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"}):""):ex||str||"Willow",13)
 else if(fam=="accessoryCircular"){w.addAccessoryWidgetBackground=true;const c=(t,s)=>{const x=T(w,t,s,1);x.centerAlignText();return x};if(run&&tick){const x=clock(w,15);x.centerAlignText()}else{c(String(d.streak||0),24);c("days",10)}}
 else if(run){const h=col(w);L(T(h,sh(d.n,18),14,1));L(clock(h,28))}
