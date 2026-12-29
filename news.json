@@ -1,24 +1,20 @@
 {
- "v": "46",
- "t": [
-  "A completely new look. Tap a subject and the timer starts",
-  "The round button in the middle is on every page, and the menu shows everything Willow can do",
-  "See what you missed: watch how your plant grew while you studied",
-  "Meet Pip, who shows you around and talks to you",
-  "Four new stages for every plant, up to 45 hours a month",
-  "Snow lies on things like real snow. Water moves, and it freezes when it snows a lot",
-  "Every animal is drawn anew. Touch an ear, a nose or a paw, throw a ball, and watch how they eat",
-  "Visitors have their own cards now, and they bring you a letter every day",
-  "Your plant grows live while the timer runs. An animal sleeps next to it, and sometimes they play with the flowers",
-  "Animals and many of your things move a little by themselves",
-  "A notification when a big update comes out. You can turn it off under Notifications"
- ],
+ "v": "46.1",
+ "t": [],
  "f": [
-  "Every flower fits the wreath of the year",
-  "The doors are finished",
-  "Willow counts how many phones use it, with one random number a day. No names, no subjects, no times"
+  "A message about a big update stays until you have seen it",
+  "Pip no longer leaves a music player behind after his tour"
  ],
  "h": [
+  [
+   "46.1",
+   "29 Dec",
+   [],
+   [
+    "A message about a big update stays until you have seen it",
+    "Pip no longer leaves a music player behind after his tour"
+   ]
+  ],
   [
    "46",
    "29 Dec",
@@ -159,14 +155,6 @@
     "The attic is part of the house now",
     "Sliding a tree no longer moves the page",
     "Trees you had before find a good spot by themselves"
-   ]
-  ],
-  [
-   "43.3",
-   "28 Dec",
-   [],
-   [
-    "No faint edge left and right of the hills"
    ]
   ]
  ],
