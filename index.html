@@ -1612,7 +1612,7 @@ let W2={};try{W2=JSON.parse(localStorage.getItem(KEY+'w')||'{}')||{}}catch(e){}
 const wkeep=()=>{try{localStorage.setItem(KEY+'w',JSON.stringify(W2))}catch(e){}};
 /* test features: tap the version number seven times */
 const LAB=()=>{if(!VER)return true;try{return localStorage.getItem(KEY+'lab')=='1'}catch(e){return false}};let labn=0,labt=0;
-dlg.addEventListener('click',e=>{if(!e.target.closest('form[data-v] b'))return;const t=Date.now();labn=t-labt<900?labn+1:1;labt=t;if(labn<7)return;labn=0;const on=!LAB();try{localStorage.setItem(KEY+'lab',on?'1':'0')}catch(x){}toast(on?'Test features are on':'Test features are off');labz();nsync();if(dlg.open)dlg.close()});
+dlg.addEventListener('click',e=>{if(!e.target.closest('form[data-v] p'))return;const t=Date.now();labn=t-labt<900?labn+1:1;labt=t;if(labn<7)return;labn=0;const on=!LAB();try{localStorage.setItem(KEY+'lab',on?'1':'0')}catch(x){}toast(on?'Test features are on':'Test features are off');labz();nsync();if(dlg.open)dlg.close()});
 const labz=()=>{document.documentElement.classList.toggle('lab',LAB())};setTimeout(labz);
 /* a drawing as a picture. It takes along every colour it uses and the page's own styles, standing still */
 function wdefs(h){const have=new Set([...h.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1])),out=[],go=t=>{for(const m of t.matchAll(/url\(["']?#([\w-]+)|href="#([\w-]+)"/g)){const i=m[1]||m[2];if(have.has(i))continue;have.add(i);const e=document.getElementById(i);if(e){const x=e.outerHTML;out.push(x);go(x)}}};go(h);return out.join('')}
