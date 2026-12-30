@@ -1,10 +1,18 @@
 {
- "v": "46.5",
+ "v": "46.6",
  "t": [],
  "f": [
-  "Willow is invite only for now: someone new needs a code. Nothing changes for you"
+  "Invite codes now work for one phone only"
  ],
  "h": [
+  [
+   "46.6",
+   "30 Dec",
+   [],
+   [
+    "Invite codes now work for one phone only"
+   ]
+  ],
   [
    "46.5",
    "30 Dec",
@@ -127,19 +135,6 @@
     "The numbers on the filters are easier to read",
     "One damaged entry can no longer stop Willow from opening"
    ]
-  ],
-  [
-   "45",
-   "29 Dec",
-   [
-    "Everything from the crates is drawn anew, with real wood, glass and brass. You keep all of it",
-    "Rooms with real floorboards, warm walls and light from the window",
-    "Five new crates",
-    "Exam plants grow like the real plant now, each in its own way",
-    "A better list for your things: see where each one is, and put it in a room with one tap",
-    "Bring something from another room while you decorate"
-   ],
-   []
   ]
  ],
  "p": {
