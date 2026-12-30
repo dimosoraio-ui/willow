@@ -1,13 +1,18 @@
 {
- "v": "46.7",
+ "v": "46.8",
  "t": [
-  "Willow speaks Greek. Look under Menu, then Language"
+  "Pip speaks Greek too. Find his tour in the menu"
  ],
- "f": [
-  "Animals walk to the flowers now, slowly, and walk back",
-  "Your daily reward is ready 24 hours after you opened the last one, not at the hour of your very first one"
- ],
+ "f": [],
  "h": [
+  [
+   "46.8",
+   "30 Dec",
+   [
+    "Pip speaks Greek too. Find his tour in the menu"
+   ],
+   []
+  ],
   [
    "46.7",
    "30 Dec",
@@ -125,17 +130,6 @@
     "Rare flowers grow just like the others, and the open ones keep their colour",
     "A plant takes as many rare flowers as it has stems. Full ones start again on the 1st",
     "Leaves sit on their stems and have their whole shape"
-   ]
-  ],
-  [
-   "45.2",
-   "29 Dec",
-   [],
-   [
-    "New stems come up with small green buds already on them, like real plants",
-    "Buds slowly get their colour before they open",
-    "Lavender flowers sit right on their stems",
-    "On exam day, your exam flower opens slowly"
    ]
   ]
  ],
