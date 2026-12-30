@@ -1,12 +1,18 @@
 {
- "v": "46.4",
+ "v": "46.5",
  "t": [],
  "f": [
-  "The page can no longer get stuck zoomed in",
-  "The book by the bean bag lies on the floor",
-  "No more big rings on the wall of the cosy room"
+  "Willow is invite only for now: someone new needs a code. Nothing changes for you"
  ],
  "h": [
+  [
+   "46.5",
+   "30 Dec",
+   [],
+   [
+    "Willow is invite only for now: someone new needs a code. Nothing changes for you"
+   ]
+  ],
   [
    "46.4",
    "30 Dec",
@@ -134,22 +140,6 @@
     "Bring something from another room while you decorate"
    ],
    []
-  ],
-  [
-   "44.1",
-   "29 Dec",
-   [],
-   [
-    "Treats come in again after every session",
-    "Flowers open slowly now, and rare ones start as a small bud too",
-    "Rare flowers are as big as the others, and fit in with them",
-    "The plant in the open timer grows and moves while you study",
-    "Your daily reward is ready at the same time every day",
-    "A missed day ends a streak, and Willow warns you an hour before",
-    "A backup keeps your colours, layouts and tree spots too",
-    "Tapping twice no longer zooms in",
-    "Tidy flowers in the Book, and a whole settings wheel"
-   ]
   ]
  ],
  "p": {
