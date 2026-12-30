@@ -1,10 +1,24 @@
 {
- "v": "46.6",
- "t": [],
+ "v": "46.7",
+ "t": [
+  "Willow speaks Greek. Look under Menu, then Language"
+ ],
  "f": [
-  "Invite codes now work for one phone only"
+  "Animals walk to the flowers now, slowly, and walk back",
+  "Your daily reward is ready 24 hours after you opened the last one, not at the hour of your very first one"
  ],
  "h": [
+  [
+   "46.7",
+   "30 Dec",
+   [
+    "Willow speaks Greek. Look under Menu, then Language"
+   ],
+   [
+    "Animals walk to the flowers now, slowly, and walk back",
+    "Your daily reward is ready 24 hours after you opened the last one, not at the hour of your very first one"
+   ]
+  ],
   [
    "46.6",
    "30 Dec",
@@ -122,18 +136,6 @@
     "Buds slowly get their colour before they open",
     "Lavender flowers sit right on their stems",
     "On exam day, your exam flower opens slowly"
-   ]
-  ],
-  [
-   "45.1",
-   "29 Dec",
-   [],
-   [
-    "Studying past midnight counts for both days, so your streak stays",
-    "A timer you paused yesterday counts for yesterday",
-    "Your things outside get darker at night too",
-    "The numbers on the filters are easier to read",
-    "One damaged entry can no longer stop Willow from opening"
    ]
   ]
  ],
