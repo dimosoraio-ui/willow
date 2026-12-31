@@ -1,10 +1,18 @@
 {
- "v": "46.8",
- "t": [
-  "Pip speaks Greek too. Find his tour in the menu"
+ "v": "46.9",
+ "t": [],
+ "f": [
+  "Willow is open. Anyone can start now, without a code"
  ],
- "f": [],
  "h": [
+  [
+   "46.9",
+   "31 Dec",
+   [],
+   [
+    "Willow is open. Anyone can start now, without a code"
+   ]
+  ],
   [
    "46.8",
    "30 Dec",
@@ -117,19 +125,6 @@
     "Willow finds a new version as soon as you open it, and updates by itself",
     "After every update, Willow tells you what changed",
     "While your timer runs, a line tells you that a new version is ready. Your timer keeps running when you update"
-   ]
-  ],
-  [
-   "45.3",
-   "29 Dec",
-   [
-    "Your weekly rest day is back: one missed day a week keeps your streak"
-   ],
-   [
-    "Every flower on a plant has its own room, none hides behind another",
-    "Rare flowers grow just like the others, and the open ones keep their colour",
-    "A plant takes as many rare flowers as it has stems. Full ones start again on the 1st",
-    "Leaves sit on their stems and have their whole shape"
    ]
   ]
  ],
