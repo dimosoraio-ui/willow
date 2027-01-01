@@ -1,10 +1,18 @@
 {
- "v": "46.9",
+ "v": "46.10",
  "t": [],
  "f": [
-  "Willow is open. Anyone can start now, without a code"
+  "Coming from TikTok or Instagram, you can start right away"
  ],
  "h": [
+  [
+   "46.10",
+   "1 Jan",
+   [],
+   [
+    "Coming from TikTok or Instagram, you can start right away"
+   ]
+  ],
   [
    "46.9",
    "31 Dec",
@@ -115,16 +123,6 @@
    [
     "The message after an update comes right away, also while your timer runs",
     "It stays until you have read it"
-   ]
-  ],
-  [
-   "45.4",
-   "29 Dec",
-   [],
-   [
-    "Willow finds a new version as soon as you open it, and updates by itself",
-    "After every update, Willow tells you what changed",
-    "While your timer runs, a line tells you that a new version is ready. Your timer keeps running when you update"
    ]
   ]
  ],
